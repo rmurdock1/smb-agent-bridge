@@ -25,6 +25,7 @@ Idea stage. Brainstormed December 2026. Nothing built yet.
 | [docs/08-alignment-and-data-bet.md](docs/08-alignment-and-data-bet.md) | Where we landed, differentiators, tiers, and how we test the data bet |
 | [docs/09-competitors-and-differentiation.md](docs/09-competitors-and-differentiation.md) | Competitor map, ways to stand apart, threats |
 | [design/README.md](design/README.md) | First-pass mockups: landing, answer, plans, owner dashboard, problem index |
+| [docs/research/](docs/research/) | Research: competitor follow-ups, data buyers and interview kit, owner interview guide |
 | [docs/decisions.md](docs/decisions.md) | Decision log (proposed and agreed) |
 
 ## Open decisions and next steps
