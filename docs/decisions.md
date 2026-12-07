@@ -16,3 +16,4 @@ Status: **Proposed** (needs both founders) or **Agreed** (with date).
 | D10 | Limit free answers (count per visitor, then account, then monthly cap) | Agreed | 2026-12-06 | Exact limits to be set from cost data |
 | D11 | Test the data bet with 5 to 10 buyer conversations and a sample report before day 90 | Proposed | 2026-12-06 | Bar: 3 say they would pay, 1 pilot or letter of intent |
 | D12 | Fair routing rule for leads when both we and a partner can solve the problem | Proposed | 2026-12-06 | Write before first partner deal |
+| D13 | Position as the vendor-neutral "general contractor for AI" for small businesses | Proposed | 2026-12-06 | See 09-competitors-and-differentiation.md |
