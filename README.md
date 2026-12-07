@@ -27,13 +27,13 @@ Idea stage. Brainstormed December 2026. Nothing built yet.
 | [design/README.md](design/README.md) | First-pass mockups: landing, answer, plans, owner dashboard, problem index |
 | [docs/decisions.md](docs/decisions.md) | Decision log (proposed and agreed) |
 
-## Next decisions (needs both of us)
+## Open decisions and next steps
 
-1. Pick a name and domain.
-2. Agree on the first problem categories and industry list.
-3. Pick two or three starter services and prices (one-off and subscription).
-4. Each of us checks our day-job outside-work and IP policies.
-5. Write a simple partnership agreement (who owns what, who does what, how money splits).
+Tracked as GitHub Issues:
+
+- **Decisions** (label `decision`): name, founders' agreement, data policy, free limits, guarantee, lead routing, starter services, positioning, 90-day checkpoint
+- **Design** (label `design`): answer page flow, landing placeholder, mobile layouts
+- **Next steps** (label `next-step`): founders' checklist, buyer and owner interview scripts, agent instructions, problem categories, tech plan, competitor follow-ups
 
 ## How we work in this repo
 
