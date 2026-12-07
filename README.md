@@ -21,6 +21,7 @@ Idea stage. Brainstormed December 2026. Nothing built yet.
 | [docs/04-intake-agent-design.md](docs/04-intake-agent-design.md) | How the agent answers, asks follow-ups, learns, and what anonymized data we keep |
 | [docs/05-mvp-plan.md](docs/05-mvp-plan.md) | Phased plan, first experiments, success and kill criteria |
 | [docs/06-market-scan.md](docs/06-market-scan.md) | What already exists and what the 2026 surveys say |
+| [docs/07-hard-questions.md](docs/07-hard-questions.md) | Challenges to the current direction we need to answer together |
 | [docs/decisions.md](docs/decisions.md) | Decision log (proposed and agreed) |
 
 ## Next decisions (needs both of us)
