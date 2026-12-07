@@ -73,7 +73,13 @@ This is cheaper, safer and easier to improve than fine-tuning, and it can be upg
 4. Patterns show which problems are common enough to turn into services.
 5. At scale, aggregated insights (how many businesses face which problems, by industry and city/state) attract partners, and that revenue keeps prices low for owners.
 
+## The core offer: a bridge to the tools you already have
+
+Most owners already pay for tools with AI built in (POS, Google, Microsoft, QuickBooks, booking apps) but never set it up, because that means calling support or digging through settings. We meet owners where they are: describe the problem, get guidance that starts with what you already own, and choose whether we set it up and connect it for you.
+
 ## Example services (we will let the data decide)
+
+- **Set up and connect what you already pay for** (built-in AI features in POS, Google, Microsoft, accounting and booking tools)
 
 - Capture every lead and follow up automatically
 - Missed-call and after-hours answering with booking

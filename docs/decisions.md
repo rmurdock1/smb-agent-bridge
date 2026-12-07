@@ -17,3 +17,5 @@ Status: **Proposed** (needs both founders) or **Agreed** (with date).
 | D11 | Test the data bet with 5 to 10 buyer conversations and a sample report before day 90 | Proposed | 2026-12-06 | Bar: 3 say they would pay, 1 pilot or letter of intent |
 | D12 | Fair routing rule for leads when both we and a partner can solve the problem | Proposed | 2026-12-06 | Write before first partner deal |
 | D13 | Position as the vendor-neutral "general contractor for AI" for small businesses | Proposed | 2026-12-06 | See 09-competitors-and-differentiation.md |
+| D14 | Core offer: be the bridge to the tools owners already have. "Set up and connect what you already pay for" is a headline service, alongside cross-tool builds | Agreed | 2026-12-07 | Owners rarely call platform support to set up built-in AI |
+| D15 | Agent architecture: one owner-facing agent with a fast tagger and knowledge lookup; specialist agents run behind the scenes | Proposed | 2026-12-07 | See 10-agent-architecture.md |
