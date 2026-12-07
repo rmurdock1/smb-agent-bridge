@@ -2,73 +2,82 @@
 
 ## One line
 
-Tell us what is slowing your business down. Our AI helps you figure out what to do about it, and our team builds and runs the fix when you want it done for you.
+Tell us the business problem you want AI to solve. Get a useful answer right away, and our team can build it for you when you are ready.
 
-## The gap we are betting on
+## Positioning
 
-Most small businesses already use AI, usually one chat app the owner uses by hand. Very few have AI built into how the business actually runs. Owners say what they lack is know-how and help, not curiosity. (Sources in [06-market-scan.md](06-market-scan.md).)
+This is **not** a "free AI assessment". It is a simple, modern prompt box:
 
-So the gap is **implementation**, not awareness. That matters for how we position this (see the critique doc).
+> What problem do you want AI to solve for your business?
 
-## Who it is for (first)
+The owner types their problem and gets an answer right away that feels like ChatGPT. The difference is that our agent:
 
-Owner-operated businesses with roughly 2 to 50 people, where the owner is also the person doing admin. Proposed starting verticals, because we already have access and credibility:
+- has seen many other small business problems, so it knows what usually works
+- recommends real solutions, including off-the-shelf tools, DIY steps and the services we offer
+- asks smart follow-up questions only when it needs more detail
+- leads naturally into ways we can help (one-off build or subscription)
 
-- **Restaurants and food businesses** (Cravin as the first case study: catering leads that get missed in email)
-- **Small medical, dental and professional offices** (existing IT client relationships through Taskbar IT)
+## Who it is for
 
-We can widen later. A focused start makes the intake smarter, the plays reusable, and the marketing believable.
+All small and medium businesses, in every industry and location. We cast a wide net on purpose: the first goal is to **learn which problems are most common, where, and in which industries**. We narrow the service catalog later, based on what the data shows.
 
 ## How it works
 
 ```
-Owner describes a problem
+Simple prompt box: "What problem do you want AI to solve?"
         |
         v
-Adaptive intake agent  -->  asks follow-up questions until it understands
-        |                     the task, how often it happens, what it costs,
-        |                     and where the data lives
+Agent answers right away (ChatGPT-style), and asks follow-up
+questions only when it needs them (industry, size, location, tools, frequency)
+        |
         v
-Free snapshot for the owner
+Answer includes:
   - what is going on, in plain words
-  - top 1 to 3 opportunities, ranked
-  - what they could try on their own
+  - practical solutions: DIY steps, recommended tools
+  - "We can build this for you" with a one-off or subscription option
         |
-        +--> DIY: they leave with useful advice (still a win; we learned something)
+        v
+Marketing funnel
+  - save or email the answer (captures contact)
+  - follow-up emails with related tips and case studies
+  - book a call / buy a one-off build / start a subscription
         |
-        +--> "Do it for me": human review, paid assessment or fixed-price play
-                    |
-                    v
-             We build it, launch it, and maintain it (monthly care plan)
+        v
+Every conversation is anonymized and added to the problem library,
+which makes the agent smarter and shows us what to build next
 ```
 
-## One front door, not two
+## How the agent "keeps learning"
 
-The original idea had two options (open question vs concierge). Proposal: merge them. The owner starts by typing their problem in a single box (feels like the open question). The agent then asks follow-up questions only when it needs them (that is the concierge). One flow is easier to build, easier to market, and gives cleaner data. See [04-intake-agent-design.md](04-intake-agent-design.md).
+In practice this does not mean retraining a model. It means:
+
+1. Every conversation becomes an anonymized, tagged **problem record** (industry, size, city/state, problem category, solution offered).
+2. When a new owner asks something, the agent first looks up similar past problems and the solutions that worked (retrieval over the problem library).
+3. We review the most common problems regularly and write better "playbook" answers for them, including our own services.
+4. Over time, answers get more specific: "Restaurants your size in New York usually solve this with X."
+
+This is cheaper, safer and easier to improve than fine-tuning, and it can be upgraded later.
 
 ## Quantity in, quality out
 
 | Side | Optimizes for | What it looks like |
 |---|---|---|
-| Intake (front end) | Quantity | Many owners, many problems, structured into a problem library |
-| Build (back end) | Quality | We only take on problems where we are confident an agent will work, built and tested by people, then maintained |
-
-The intake data has the most value **to us first**: it tells us which problems are common enough to turn into repeatable, fixed-price "plays".
+| Front end | Quantity | A wide net of owners and problems, structured into an anonymized problem library |
+| Back end | Quality | We build only where we are confident an agent will work, with human review, testing and maintenance |
 
 ## The flywheel
 
-1. More owners use the free intake.
-2. We see which problems repeat.
-3. We turn repeat problems into plays that are faster and cheaper to deliver.
-4. Cheaper, proven plays (with case studies) win more clients.
-5. Anonymized patterns become content ("what 200 Brooklyn restaurants asked about AI") that brings in more owners.
-6. Later, with enough volume and owner consent, partners pay to reach the right owners.
+1. Simple prompt box brings in owners from every industry.
+2. Each conversation adds to the problem library.
+3. The agent gives better answers, which brings more owners.
+4. Patterns show which problems are common enough to turn into services.
+5. At scale, aggregated insights (how many businesses face which problems, by industry and city/state) attract partners, and that revenue keeps prices low for owners.
 
-## Example plays (to validate)
+## Example services (we will let the data decide)
 
-- Never miss a lead: capture inquiries from web, email and phone, auto-reply, follow up, hand off to a person
+- Capture every lead and follow up automatically
 - Missed-call and after-hours answering with booking
 - Review replies and Google Business Profile upkeep
 - Invoice and payment reminders
-- Weekly "how did we do" report pulled from the POS or booking system
-- Front-desk inbox triage
+- Weekly reports pulled from the POS or booking system
+- Inbox triage

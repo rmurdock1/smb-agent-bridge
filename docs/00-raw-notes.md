@@ -38,3 +38,12 @@ From a post by our CEO: a software factory should optimize for quality, not quan
 - What are the flaws, and can we get around them? If some are deal breakers, we want to know so we can pivot.
 - Is the entry point marketable, or at least different from regular consulting?
 - Execution will be tailored as we learn, but the core is: use AI to build agentic solutions for SMBs, and use the data we capture to attract partners and data buyers.
+
+## Direction update (December 6, 2026)
+
+- Do not position this as a free AI assessment. Keep it simple and modern: ask owners to type the business problem they want AI to solve.
+- That leads into a marketing funnel, but still gives an output similar to ChatGPT. Our agent should keep learning from common business problems and offer solutions, including our own.
+- Do not start with one or two industries. A wide net gives us more chances to learn about SMB problems across the board; we narrow the services later.
+- Data: learn from it and anonymize it so sensitive data is not shared. What we really need is the number of businesses facing similar issues by industry and area (state/city). That is enough to learn from and to offer insights to partners when we scale.
+- First goal: learn from the problems companies are facing, with a capable agent that asks dynamic questions or gives insights right away while offering ways we can help.
+- Open to subscriptions or one-off services, since SMBs do not have much to invest. That is why the data has to be a rich resource.

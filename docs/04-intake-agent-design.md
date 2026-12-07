@@ -1,71 +1,82 @@
-# Intake agent design
+# Agent design
 
 ## Goal
 
-Understand a business problem well enough to (1) give the owner something useful for free and (2) tell us whether it is a play we can build with confidence. Ask as few questions as possible.
+Give the owner a useful answer right away, ask follow-up questions only when they make the answer better, capture an anonymized problem record, and offer ways we can help.
 
-## Flow
+## Experience
 
-1. **Open box.** "What is slowing your business down, or what do you wish ran itself?" Plain text.
-2. **Quick profile** (only what we do not already know): type of business, team size, main tools (POS, booking, email, phone, accounting).
-3. **Dynamic follow-ups.** The agent works through a checklist and only asks about gaps:
-   - What exactly happens today, step by step?
-   - How often? (daily, weekly, per customer)
-   - Who does it and how long does it take?
-   - What does it cost when it goes wrong? (missed sale, angry customer, late payment)
-   - Where does the information live? (email, paper, POS, spreadsheet)
+1. **One prompt box.** "What problem do you want AI to solve for your business?" Clean, modern, no form fields up front.
+2. **Instant answer.** The agent answers right away with what it knows.
+3. **Smart follow-ups.** When the answer would improve, the agent asks one or two questions at a time, for example:
+   - What kind of business is it, and roughly how many people?
+   - What city and state?
+   - What tools do you use today (POS, booking, email, spreadsheets)?
+   - How often does this happen, and what does it cost you when it goes wrong?
    - What would "fixed" look like?
-   - Any sensitive data involved? (patients, payments)
-   - Budget comfort and urgency
-4. **Snapshot** shown to the owner: what is going on, top 1 to 3 opportunities, a DIY tip for each, and an honest note if AI is not the right fix.
-5. **Routing**: DIY, book a paid assessment, or "this matches a play we run" with a price range.
+4. **The answer includes:**
+   - What is going on, in plain words
+   - DIY steps and recommended tools (with rough costs)
+   - "We can build this for you": one-off or subscription, with a price range
+5. **Funnel hooks:** save or email the answer, get related tips, book a call, buy.
 
-## Opportunity score (internal)
+## The agent's three jobs
 
-Score each opportunity 1 to 5 on:
-
-| Factor | Question |
+| Job | How |
 |---|---|
-| Frequency | How often does this happen? |
-| Pain | Time or money lost each time |
-| Repeatability | Same steps every time? |
-| Data access | Can an agent reach the data (API, inbox, export)? |
-| Risk | What happens if the agent gets it wrong? (lower is better) |
-| Play fit | Does it match a play we already run? |
+| Answer well | Language model plus lookup of similar past problems and our playbook answers |
+| Ask the right questions | A checklist of missing details (industry, size, location, tools, frequency, cost, data, goal); ask only about gaps |
+| Capture data | Turn every conversation into a structured, anonymized problem record |
 
-High score plus play fit means we raise it to "we can build this".
+## Learning loop
 
-## Data we keep (problem record)
+1. Store each anonymized problem record with tags.
+2. On new questions, find similar records and the answers and services that worked.
+3. Every week or two, review the top problems and improve the playbook answers.
+4. Track which answers lead to saves, calls and purchases, and favor those.
+
+## Problem record (anonymized)
 
 ```
 problem_id
 created_at
-vertical            e.g. restaurant, dental, salon
-team_size_band      e.g. 1-5, 6-20, 21-50
-tools               list
-problem_summary     redacted, in our words
-problem_category    taxonomy tag (lead capture, scheduling, billing, reviews, reporting, inbox, other)
+industry            e.g. restaurant, salon, dental, landscaping, retail
+size_band           1-5, 6-20, 21-50, 51-200
+city
+state
+problem_category    lead capture, scheduling, customer service, billing,
+                    reviews and marketing, reporting, inventory, hiring, inbox, other
+problem_summary     short, redacted, in our words
+tools_mentioned
 frequency
-estimated_cost_band
-data_sources
-sensitive_data_flag
-opportunity_scores
-recommended_play
-route               diy | assessment | play | not_a_fit
-consent_research    yes/no (can be used in anonymized reports)
-consent_partners    yes/no (wants partner offers)
-contact             only if they give it, stored separately
+cost_band
+solution_offered    diy | tool | our_service | custom
+outcome             saved | emailed | call_booked | purchased | none
+helpful_rating
 ```
 
-## Privacy rules for the agent
+Contact details (if given) are stored separately and never included in insights.
 
-- Tell users up front: do not share customer, patient or payment details.
-- Automatically redact names, phone numbers, emails and anything that looks like account or health info before storing.
-- Store contact details apart from problem records.
-- Medical or financial clients: no protected data in the intake at all; real builds only with tools that sign the required agreements (for example a HIPAA business associate agreement).
+## Insights we can produce
+
+- Number of businesses facing each problem category, by industry
+- Same, by city and state
+- Trends over time (what is rising)
+- Which solutions owners pick
+
+**Rule:** only show a number when the group has at least 10 businesses. Otherwise merge into a wider area or category.
+
+## Privacy rules
+
+- Tell users not to share customer, patient or payment details.
+- Automatically redact names, phone numbers, emails, addresses and account or health info before storing.
+- Plain-language notice: we learn from anonymized, combined data and never sell individual conversations.
+- Consent checkbox when an email is collected.
 
 ## Build notes (first version)
 
-- Start with a hosted form plus an AI step behind it, or a simple chat page.
-- A short system prompt with the checklist above, plus a structured JSON output for the problem record.
-- Rate limits and a cheaper model for early turns to keep costs down.
+- Simple web page with a chat box.
+- Language model with a system prompt, the follow-up checklist, and a structured output for the problem record.
+- A database for problem records, with search over similar problems.
+- Rate limits, bot protection, cost tracking per conversation.
+- Email capture connected to an email tool for the follow-up funnel.

@@ -1,48 +1,56 @@
 # MVP plan
 
-Principle: prove owners will pay for the build and the maintenance before building a big platform. Do things by hand first.
+First goal: **learn what problems businesses are facing**, with an agent that answers well and offers ways we can help.
 
 ## Phase 0: Foundations (2 to 3 weeks)
 
 - [ ] Both founders check day-job policies
 - [ ] Founders' agreement drafted
-- [ ] Pick name and starting verticals
-- [ ] Define three plays: what is included, tool stack, setup price, monthly price
-- [ ] Data policy written in plain language
+- [ ] Pick a name and domain
+- [ ] Problem categories and industry list (first version of the taxonomy)
+- [ ] Privacy notice in plain language
+- [ ] Two or three starter services we can deliver (one-off and subscription), priced
 
-## Phase 1: Concierge by hand (4 to 6 weeks)
+## Phase 1: Launch the prompt box (4 to 6 weeks)
 
-The "AI" can be us plus Claude behind a simple form at first. The point is learning, not software.
+- [ ] Simple, modern landing page with one prompt box
+- [ ] Agent v1: instant answers, follow-up questions, our services in answers
+- [ ] Anonymized problem records saved for every conversation, with redaction
+- [ ] Email capture and a short follow-up sequence
+- [ ] Rate limits and cost tracking
+- [ ] Share with warm networks: Taskbar IT clients, Cravin's network, local business groups, friends and family who run businesses
+- [ ] Build one real case study (for example, Cravin catering leads)
 
-- [ ] Simple landing page in problem language, with one intake form
-- [ ] Run 15 to 20 intake conversations with real owners (Taskbar IT clients, the restaurant's neighbors, local business groups)
-- [ ] Build play #1 for Cravin (catering lead capture and follow-up) and measure before and after
-- [ ] Tag every conversation into the problem taxonomy
+**Success looks like:** 200+ conversations across 10+ industries, 20%+ give an email, owners rate answers as useful, first 3 paying customers.
 
-**Success looks like:** 5 paid assessments, 2 paid play setups, 1 case study with real numbers.
+## Phase 2: Learn and sharpen (ongoing)
 
-**Kill or pivot signals:** owners like the free advice but nobody pays; every problem is different (no repeatable plays); delivery takes far more hours than priced.
+- [ ] Weekly review of top problems; improve playbook answers
+- [ ] Turn the most common requests into standard services with fixed prices
+- [ ] Publish small trend posts from the data (groups of 10+ only)
+- [ ] Targeted marketing tests by industry or city, compare results
 
-## Phase 2: Self-serve intake agent (6 to 8 weeks)
+**Success looks like:** 1,000+ conversations, 10+ subscribers, clear top 5 problem categories.
 
-- [ ] Adaptive chat intake on the site, structured problem records saved to a database
-- [ ] Automatic snapshot with human review before anything called a "plan"
-- [ ] Public problem library page with anonymized examples
-- [ ] Care plan billing and basic monitoring for live agents
+## Phase 3: Partners and insights (at scale)
 
-**Success looks like:** 100+ completed intakes, 10 or more paying care-plan clients.
-
-## Phase 3: Partners and insights (later, only with volume)
-
-- [ ] First anonymized "what owners are asking" report
-- [ ] Opt-in partner offers with disclosed referral fees
-- [ ] Explore SBDC, chamber or city small-business program partnerships
+- [ ] First aggregated insights report (problems by industry and city/state)
+- [ ] Talk to potential partners: SMB software companies, banks, SBDCs, city and state agencies
+- [ ] Opt-in partner offers for owners
+- [ ] Use partner revenue to lower prices for owners
 
 ## Metrics to track from day one
 
-- Intakes started vs finished
-- Percent routed to assessment or play
-- Assessment to build conversion
-- Hours spent per build vs price
-- Care plan churn
-- Cost per intake (AI usage)
+- Conversations started and finished
+- Industries and locations covered
+- Email capture rate
+- Helpful rating
+- Conversion to call, one-off build and subscription
+- Cost per conversation
+- Hours per build vs price
+
+## Signals to rethink
+
+- Owners use it like free ChatGPT but almost no one gives an email or pays
+- Cost per conversation is higher than what paying customers bring in
+- Problems are so scattered that no service repeats

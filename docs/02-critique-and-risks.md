@@ -1,96 +1,75 @@
 # Critique and risks
 
-Ranked from most serious to least. For each: what is wrong, how bad it is, and a way around it.
+Updated December 6, 2026 after the direction change (simple prompt box, wide net, aggregated anonymized data).
 
 ## Bottom line
 
-Nothing here kills the idea. One piece does not work the way it was first described: **selling the data to subsidize the service**. Keep the data, but use it for ourselves first and treat outside data revenue as a much later, opt-in bonus. The core business (free intake that leads to focused, productized builds plus maintenance) is sound, but the free AI assessment by itself is **not** a differentiator.
+The updated direction fixes the biggest earlier concern. Learning from **aggregated, anonymized counts** (how many businesses face which problem, by industry and city/state) is far safer and more useful than selling raw conversations. The main risks now are about execution: getting traffic to a broad product, making the answers clearly better than ChatGPT, and turning free users into paying ones.
 
 ---
 
-## 1. Selling the data (serious, needs a redesign)
+## 1. Answers have to beat "just ask ChatGPT" (serious)
 
-**The problem**
-
-- **Trust.** Owners will be describing their margins, staff problems, customers and messy operations. If they think it gets sold, they share less or leave. If we do not tell them clearly, that is deceptive, and it is the kind of thing the FTC goes after.
-- **Low value early.** Buyers pay for scale and consistency. A few hundred free-form conversations from a mix of industries are not worth much yet.
-- **Governments already get this for free.** The Federal Reserve's Small Business Credit Survey, Census surveys, and big-company research (Intuit, Goldman Sachs, JPMorgan Chase Institute) already publish detailed SMB AI data with thousands of respondents.
-- **Regulated data.** A medical office may paste patient details into the chat. That is protected health information and brings HIPAA into play the moment we store it.
-- **Conflict of interest.** If partners pay us to reach owners, our recommendations could look bought.
+If our answer feels the same as ChatGPT, owners have no reason to come back or pay.
 
 **Way around it**
+- Lean on what ChatGPT does not have: patterns from many similar businesses ("most salons your size solve this with..."), specific tool recommendations with real costs, and a human team that will build it.
+- Keep answers short, concrete and action-focused.
+- Show the "we can build this" option as part of the answer, not as a pop-up.
+- Track whether owners say the answer was useful.
 
-- Never sell raw conversations or anything that identifies a business. Write that on the homepage. It becomes a trust selling point.
-- Use the data internally to decide which plays to build.
-- Publish free, anonymized "what owners are asking" reports. That is marketing, not a product, and it builds authority.
-- Later, with real volume: opt-in partner offers ("Want quotes from vetted payroll providers?"), disclosed referral fees, sponsored reports, or grant-funded programs with SBDCs and local business groups.
-- Build redaction in from day one and tell users not to share customer or patient details.
+## 2. A wide net makes marketing harder (moderate, accepted trade-off)
 
-## 2. The free assessment is not differentiated (serious, fix with positioning)
+We chose to cast a wide net to learn across all industries. The trade-off: "for every business" messaging is harder to make stand out, and ads cost more when the audience is broad.
 
-**The problem.** Free "AI readiness assessments" and "AI audits" are everywhere in 2026: Tally forms, Upwork and Fiverr gigs, and agency quizzes that promise a plan in 24 hours. Owners can also just ask ChatGPT or Claude. A chat box that says "here is how AI can help" will blend in.
+**Way around it**
+- Keep the product broad, but run marketing in small, targeted pushes (one industry or neighborhood at a time) and compare results.
+- Use the problem library for content ("the top 5 problems NYC restaurants asked AI to fix this month"). Each post targets a niche while the product stays broad.
+- Start with warm channels: Taskbar IT clients, Cravin's network, local business groups, SBDCs and chambers.
 
-**Way around it.** The differentiation has to come from what happens after the answer and from focus:
+## 3. Anonymization has to be real (moderate, solvable)
 
-- **Speak in problem language, not AI language.** Owners search "missed catering orders", not "agentic solutions".
-- **Vertical depth.** An intake that already knows how restaurants or medical front desks work asks better questions than a generic one.
-- **Proof.** Real case studies with numbers (Cravin first).
-- **Fixed-price plays with clear outcomes** instead of open-ended consulting.
-- **We run it for you.** Maintenance is the part competitors skip and owners fear most.
-- **Local trust.** Brooklyn, existing IT clients, in person if needed.
-- **The public problem library** grows over time and is hard to copy quickly.
+Counts by industry and city/state are the right level. Risks to plan for:
+- **Small groups can identify a business.** "1 dental office in a small town" is not anonymous. Only report a number when the group has at least 10 businesses (or merge into a wider area or category).
+- **Owners may paste sensitive details** (customer names, patient info, account numbers). Redact them automatically before storing, and tell owners not to share them.
+- **Be upfront.** Plain-language notice: we learn from anonymized, combined data to improve the service and share industry trends, and we never sell individual conversations. Get consent when contact info is collected.
+- **Health and finance businesses** need extra care. Never store protected data from them.
 
-## 3. Two front doors split focus (moderate, easy fix)
+## 4. Free answers cost money (moderate)
 
-Two separate experiences means two things to build, explain and maintain, and data in two shapes. Merge into one adaptive intake (see concept doc).
+Every conversation costs AI usage, and a wide-open box attracts spam and people using it as a free chatbot.
 
-## 4. Custom builds do not scale at SMB budgets (serious)
+**Way around it**
+- Rate limits, bot protection, and a short limit on free conversation length.
+- Give the full answer and save/email option in exchange for an email address.
+- Use a cheaper model for simple turns.
+- Track cost per conversation from day one.
 
-A one-off custom agent for a business that can spend a few thousand dollars barely pays for discovery. Custom work also means custom maintenance.
+## 5. SMBs have little money (accepted, shapes pricing)
 
-**Way around it.** A small catalog of plays we reuse across clients, each with a setup fee and a monthly plan. Take custom work only when it can become a new play. This is the "quality not quantity" rule in practice: only say yes where we are confident.
+Offer both one-off builds and low monthly subscriptions. Keep the first purchase small and the value obvious. Data and partner revenue help later, but cannot pay the bills early.
 
-## 5. Getting owners in the door (serious)
+## 6. Data revenue takes scale (moderate, timing)
 
-Owners do not wake up looking for an AI intake tool. The site needs traffic, and paid ads to SMB owners are expensive.
+Partners care about the numbers once they are large and steady. Plan on data revenue only after thousands of conversations. Until then, use the data for learning, content and deciding what services to build.
 
-**Way around it.** Start with warm channels: Taskbar IT clients, the restaurant's network, neighboring businesses, local business improvement districts, chambers of commerce, Small Business Development Centers. Use the intake as a tool we run *with* owners in person at first. Content from the problem library builds organic traffic later.
+## 7. One-off and custom builds can eat time (moderate)
 
-## 6. "SMB" is too broad (moderate)
+Small businesses can only spend so much, and every custom build has to be maintained. Turn repeat requests into standard services with fixed prices, and price maintenance into subscriptions.
 
-A restaurant, a dental office and a landscaping company have very different problems and tools. A broad launch makes the intake generic and the marketing vague. Start with one or two verticals.
+## 8. AI advice can be wrong (moderate)
 
-## 7. AI advice can be wrong (moderate)
-
-The free snapshot could recommend something that does not work, or that we cannot build. That hurts trust and could create liability.
-
-**Way around it.** Keep the free snapshot general and cautious. Anything presented as a plan gets human review. Clear terms: it is guidance, not a guarantee. Score our own confidence and say when something is not a good fit for AI.
-
-## 8. Maintenance is real work (moderate)
-
-Agents break when a website changes, a tool changes its API, or a model update shifts behavior. If we promise maintenance, we need monitoring, alerts and a pricing model that covers it.
-
-**Way around it.** Standard tool stack per play, logging on every agent, monthly care plan priced to cover tool costs plus time.
+Clear terms (guidance, not a guarantee), cautious wording, and human review before anything is sold as a build plan.
 
 ## 9. Day jobs and partnership basics (must do before launch)
 
-- Both founders should check their employer's outside-work, conflict-of-interest and IP policies. This matters more if a day job already involves AI consulting, since this could look like competing work.
-- Do not use employer time, laptops or client knowledge.
-- Put a simple founders' agreement in writing: ownership split, roles, who owns code and content, what happens if one person leaves.
-- Run money through a business entity, not personal accounts.
-
-## 10. Cost of a free AI tool (minor, manageable)
-
-Open, free AI chat costs money per conversation and attracts spam. Rate limits, a cheap model for the first turns, and an email gate before the full snapshot keep it in check.
+- Both founders check outside-work, conflict-of-interest and IP policies. This matters more if a day job involves AI consulting.
+- No employer time, devices or client knowledge.
+- Founders' agreement in writing (ownership, roles, IP, exit).
+- Run money through a business entity.
 
 ---
 
 ## Is anything insurmountable?
 
-| Risk | Verdict |
-|---|---|
-| Data sale as the subsidy | Does not work early. Reorder it: internal use now, opt-in partner revenue later |
-| Commodity front end | Solvable through focus, proof and follow-through |
-| Custom builds | Solvable through productized plays |
-| Acquisition | Hard but normal; warm channels first |
-| Everything else | Normal startup work |
+No. The two things to prove early are: (1) owners find the answers more useful than ChatGPT, and (2) some of them pay for a build or subscription.
