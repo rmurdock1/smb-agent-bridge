@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>05 Small Business Index</title><link rel="stylesheet" href="styles.css">
+<style>
+.main { max-width: 1240px; margin: 0 auto; padding: 8px 32px 48px; }
+.head { display: flex; justify-content: space-between; align-items: flex-end; margin: 16px 0 22px; }
+.head h1 { font-size: 34px; letter-spacing: -.03em; }
+.filters { display: flex; gap: 8px; }
+.filters .chip { font-weight: 500; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.kpi { padding: 18px 20px; }
+.kpi .v { font-size: 28px; font-weight: 700; letter-spacing: -.02em; }
+.kpi .l { font-size: 13px; color: var(--muted); }
+.grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; margin-top: 18px; }
+.panel { padding: 22px; }
+.panel h3 { font-size: 16px; margin-bottom: 4px; }
+.bar { display: grid; grid-template-columns: 170px 1fr 56px; align-items: center; gap: 12px; margin-top: 14px; font-size: 14px; }
+.track { height: 12px; background: var(--bg); border-radius: 6px; overflow: hidden; }
+.fill { height: 100%; background: var(--accent); border-radius: 6px; }
+.num { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 12px; }
+th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 8px 0; border-bottom: 1px solid var(--line); }
+td { padding: 11px 0; border-bottom: 1px solid var(--line); }
+.up { color: var(--ok); font-weight: 600; }
+.quote { background: var(--bg); border-radius: 12px; padding: 12px 14px; font-size: 14px; margin-top: 10px; font-style: italic; color: #3A3F47; }
+.lock { margin-top: 18px; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; background: var(--ink); color: #fff; border-radius: var(--radius); }
+</style></head>
+<body>
+<nav class="nav">
+  <div class="logo"><div class="logo-mark"></div>Bridge <span class="tag" style="margin-left:6px">Index</span></div>
+  <div class="nav-links"><a>Overview</a><a>Industries</a><a>Locations</a><a>Reports</a></div>
+  <a class="btn btn-dark">Get full access</a>
+</nav>
+<div class="main">
+  <div class="head">
+    <div><div class="eyebrow">Small Business Problem Index · sample data</div><h1>What small businesses want AI to fix</h1>
+    <p class="muted">Anonymized and combined. Only groups of 10+ businesses are shown.</p></div>
+    <div class="filters"><span class="chip">Industry: All ▾</span><span class="chip">Location: New York ▾</span><span class="chip">Last 90 days ▾</span></div>
+  </div>
+
+  <div class="kpis">
+    <div class="card kpi"><div class="l">Problems described</div><div class="v">4,812</div></div>
+    <div class="card kpi"><div class="l">Industries</div><div class="v">38</div></div>
+    <div class="card kpi"><div class="l">Want help now</div><div class="v">31%</div></div>
+    <div class="card kpi"><div class="l">Fastest rising</div><div class="v" style="font-size:20px;padding-top:6px">Late payments ▲42%</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="card panel">
+      <h3>Top problems</h3><p class="muted" style="font-size:13px">Share of businesses that described each problem</p>
+      <div class="bar"><span>Missed leads and inquiries</span><div class="track"><div class="fill" style="width:88%"></div></div><span class="num">22%</span></div>
+      <div class="bar"><span>Scheduling and no-shows</span><div class="track"><div class="fill" style="width:68%"></div></div><span class="num">17%</span></div>
+      <div class="bar"><span>Getting paid on time</span><div class="track"><div class="fill" style="width:56%"></div></div><span class="num">14%</span></div>
+      <div class="bar"><span>Reviews and reputation</span><div class="track"><div class="fill" style="width:44%"></div></div><span class="num">11%</span></div>
+      <div class="bar"><span>Inbox and admin overload</span><div class="track"><div class="fill" style="width:40%"></div></div><span class="num">10%</span></div>
+      <div class="bar"><span>Knowing my numbers</span><div class="track"><div class="fill" style="width:32%"></div></div><span class="num">8%</span></div>
+      <div class="bar"><span>Hiring and staffing</span><div class="track"><div class="fill" style="width:24%"></div></div><span class="num">6%</span></div>
+    </div>
+    <div class="card panel">
+      <h3>By industry</h3><p class="muted" style="font-size:13px">#1 problem per industry</p>
+      <table>
+        <tr><th>Industry</th><th>Top problem</th><th>Trend</th></tr>
+        <tr><td>Restaurants</td><td>Missed catering and large orders</td><td class="up">▲ 18%</td></tr>
+        <tr><td>Salons and spas</td><td>No-shows</td><td class="up">▲ 9%</td></tr>
+        <tr><td>Home services</td><td>Missed calls</td><td class="up">▲ 21%</td></tr>
+        <tr><td>Dental and medical</td><td>Front-desk phone volume</td><td class="up">▲ 12%</td></tr>
+        <tr><td>Retail</td><td>Inventory and reordering</td><td class="up">▲ 6%</td></tr>
+      </table>
+      <div class="quote">"We spend Monday mornings chasing invoices instead of doing the work." <span class="muted" style="font-style:normal">· Home services, 6 to 20 staff</span></div>
+    </div>
+  </div>
+
+  <div class="lock">
+    <div><b>Full access for partners and researchers</b><div style="color:#C9CDD3;font-size:14px">City-level breakdowns, monthly trends, exports and opted-in introductions.</div></div>
+    <a class="btn btn-primary">Request access</a>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>04 Owner dashboard</title><link rel="stylesheet" href="styles.css">
+<style>
+.app { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; }
+.sidebar { background: var(--surface); border-right: 1px solid var(--line); padding: 22px 16px; }
+.sidebar .item { padding: 10px 12px; border-radius: 10px; font-size: 14.5px; color: var(--muted); margin-top: 4px; display: flex; gap: 10px; }
+.sidebar .item.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.main { padding: 28px 36px; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.top h1 { font-size: 26px; letter-spacing: -.02em; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 22px 0; }
+.stat { padding: 18px 20px; }
+.stat .v { font-size: 28px; font-weight: 700; letter-spacing: -.02em; }
+.stat .l { font-size: 13px; color: var(--muted); }
+.stat .d { font-size: 12.5px; color: var(--ok); font-weight: 600; }
+.grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; }
+.panel { padding: 20px 22px; }
+.panel h3 { font-size: 16px; margin-bottom: 12px; display: flex; justify-content: space-between; }
+.row { display: flex; align-items: center; gap: 14px; padding: 13px 0; border-top: 1px solid var(--line); }
+.row .ico { width: 38px; height: 38px; border-radius: 10px; background: var(--bg); display: grid; place-items: center; font-size: 18px; }
+.row .t { flex: 1; }
+.row .t b { font-size: 14.5px; display: block; }
+.row .t span { font-size: 13px; color: var(--muted); }
+.status { font-size: 12.5px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+.opp { border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-top: 10px; }
+.opp b { font-size: 14.5px; }
+.ask { margin-top: 18px; display: flex; align-items: center; gap: 10px; background: var(--ink); color: #C9CDD3; border-radius: 14px; padding: 14px 18px; }
+.ask .send { margin-left: auto; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; }
+</style></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo" style="padding:0 8px 18px"><div class="logo-mark"></div>Bridge</div>
+    <div class="item on">🏠 Overview</div>
+    <div class="item">⚙️ My agents</div>
+    <div class="item">💬 Questions</div>
+    <div class="item">💡 Opportunities</div>
+    <div class="item">🧾 Billing</div>
+    <div class="item">🙋 Support</div>
+    <div class="card" style="margin-top:28px;padding:14px;box-shadow:none">
+      <div style="font-size:13px;font-weight:600">Your team</div>
+      <div class="muted" style="font-size:12.5px;margin-top:4px">Two named team members look after your agents. Reply time under 4 hours.</div>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="top">
+      <div><div class="muted" style="font-size:14px">Good morning</div><h1>Cravin Kitchen</h1></div>
+      <a class="btn btn-primary">＋ Ask about a new problem</a>
+    </div>
+
+    <div class="stats">
+      <div class="card stat"><div class="l">Catering inquiries captured</div><div class="v">27</div><div class="d">▲ 9 vs last month</div></div>
+      <div class="card stat"><div class="l">Avg. first reply</div><div class="v">2 min</div><div class="d">was 6 hours</div></div>
+      <div class="card stat"><div class="l">Reviews answered</div><div class="v">41</div><div class="d">100% this month</div></div>
+      <div class="card stat"><div class="l">Hours saved (est.)</div><div class="v">18</div><div class="d">this month</div></div>
+    </div>
+
+    <div class="grid">
+      <div class="card panel">
+        <h3>My agents <span class="muted" style="font-weight:500;font-size:13px">All running</span></h3>
+        <div class="row"><div class="ico">📥</div><div class="t"><b>Catering inquiry inbox</b><span>Email, text and phone into one place, instant replies, follow-ups</span></div><span class="status" style="color:var(--ok)"><i class="dot" style="background:var(--ok)"></i>Healthy</span></div>
+        <div class="row"><div class="ico">⭐</div><div class="t"><b>Review replies</b><span>Drafts replies to Google reviews for your approval</span></div><span class="status" style="color:var(--ok)"><i class="dot" style="background:var(--ok)"></i>Healthy</span></div>
+        <div class="row"><div class="ico">📞</div><div class="t"><b>After-hours answering</b><span>Answers questions, takes orders for pickup</span></div><span class="status" style="color:var(--warn)"><i class="dot" style="background:var(--warn)"></i>We're fixing it</span></div>
+        <p class="muted" style="font-size:12.5px;margin-top:10px">Heads up: your menu changed, so we're updating the phone agent. No action needed.</p>
+      </div>
+      <div class="card panel">
+        <h3>Opportunities for you</h3>
+        <div class="opp"><span class="tag">Saves ~5 hrs/mo</span><br><b>Auto-send invoices for catering deposits</b><p class="muted" style="font-size:13px">12 of 27 bookings were invoiced by hand.</p></div>
+        <div class="opp"><span class="tag tag-warm">You already pay for this</span><br><b>Turn on online ordering reminders in your POS</b><p class="muted" style="font-size:13px">Included in your current plan, just not switched on.</p></div>
+        <div class="ask">Ask anything about your business...<span class="send">↑</span></div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

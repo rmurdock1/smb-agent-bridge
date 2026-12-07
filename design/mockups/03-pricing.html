@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>03 Plans</title><link rel="stylesheet" href="styles.css">
+<style>
+.head { text-align: center; margin: 40px auto 36px; max-width: 700px; }
+.head h1 { font-size: 44px; letter-spacing: -.03em; line-height: 1.1; margin-top: 10px; }
+.tiers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+.tier { padding: 26px 22px; display: flex; flex-direction: column; }
+.tier h3 { font-size: 18px; }
+.tier .price { font-size: 34px; font-weight: 700; letter-spacing: -.03em; margin: 14px 0 2px; }
+.tier .price small { font-size: 14px; font-weight: 500; color: var(--muted); }
+.tier ul { list-style: none; margin: 18px 0 22px; flex: 1; }
+.tier li { font-size: 14px; padding: 7px 0; display: flex; gap: 10px; border-top: 1px solid var(--line); }
+.tier li::before { content: "✓"; color: var(--accent); font-weight: 700; }
+.tier.pop { border: 2px solid var(--accent); position: relative; }
+.badge { position: absolute; top: -12px; left: 22px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; }
+.tier .btn { justify-content: center; }
+.guarantee { max-width: 1176px; margin: 28px auto 56px; padding: 22px 28px; display: flex; align-items: center; gap: 20px; background: var(--warm); border-radius: var(--radius); }
+.shield { width: 52px; height: 52px; border-radius: 14px; background: #fff; display: grid; place-items: center; font-size: 26px; flex: none; }
+</style></head>
+<body>
+<nav class="nav">
+  <div class="logo"><div class="logo-mark"></div>Bridge</div>
+  <div class="nav-links"><a>How it works</a><a>Services</a><a style="color:var(--ink);font-weight:600">Pricing</a><a>Small Business Index</a></div>
+  <a class="btn btn-dark">Talk to a person</a>
+</nav>
+<div class="head">
+  <div class="eyebrow">Plans</div>
+  <h1>Start free. Pay only when you want it done for you.</h1>
+  <p class="muted" style="margin-top:12px;font-size:17px">One-time builds or monthly plans. Fixed prices, no long contracts.</p>
+</div>
+<div class="tiers">
+  <div class="card tier">
+    <h3>Ask</h3><p class="muted" style="font-size:14px">Answers for any business problem</p>
+    <div class="price">$0</div>
+    <ul><li>5 questions a month</li><li>Step-by-step DIY plans</li><li>Tool picks with real costs</li><li>Email your plans</li></ul>
+    <a class="btn">Ask a question</a>
+  </div>
+  <div class="card tier">
+    <h3>Agent</h3><p class="muted" style="font-size:14px">Ready-made automations, light setup</p>
+    <div class="price">$49<small>/mo</small></div>
+    <ul><li>Unlimited questions</li><li>Pick from our standard agents</li><li>Guided setup in under an hour</li><li>Remembers your business</li></ul>
+    <a class="btn">Choose Agent</a>
+  </div>
+  <div class="card tier pop">
+    <span class="badge">Most popular</span>
+    <h3>Done for you</h3><p class="muted" style="font-size:14px">We build, run and maintain it</p>
+    <div class="price">$149<small>/mo per solution</small></div>
+    <ul><li>Setup included</li><li>Connects your existing tools</li><li>Monitoring and fixes</li><li>Monthly "what to automate next" report</li><li>Done-right guarantee</li></ul>
+    <a class="btn btn-primary">Start a plan</a>
+  </div>
+  <div class="card tier">
+    <h3>Full service</h3><p class="muted" style="font-size:14px">Strategy, builds and ongoing reviews</p>
+    <div class="price">Custom</div>
+    <ul><li>Business-wide assessment</li><li>Roadmap of what to automate</li><li>Multiple builds, one team</li><li>Quarterly reviews</li></ul>
+    <a class="btn btn-dark">Book a call</a>
+  </div>
+</div>
+<div class="guarantee">
+  <div class="shield">🛡️</div>
+  <div><b style="font-size:17px">Done-right guarantee</b><p class="muted" style="font-size:14.5px">If it doesn't work the way we promised in the first 30 days, we fix it free or refund your setup. Prefer a one-time build? From $500, and you own it.</p></div>
+</div>
+</body></html>

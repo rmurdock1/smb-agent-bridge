@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>02 Answer</title><link rel="stylesheet" href="styles.css">
+<style>
+.wrap { display: grid; grid-template-columns: 1fr 340px; gap: 28px; max-width: 1240px; margin: 8px auto 48px; padding: 0 32px; }
+.thread { display: flex; flex-direction: column; gap: 18px; }
+.msg-user { align-self: flex-end; background: var(--ink); color: #fff; padding: 14px 18px; border-radius: 18px 18px 4px 18px; max-width: 620px; font-size: 15.5px; }
+.agent { display: flex; gap: 14px; }
+.avatar { width: 34px; height: 34px; border-radius: 10px; background: var(--accent); flex: none; position: relative; }
+.avatar::after { content: ""; position: absolute; left: 8px; right: 8px; top: 15px; height: 4px; border-radius: 4px; background: var(--accent-soft); }
+.bubble { flex: 1; }
+.followup { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+.followup .opts { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.followup .opts .chip.sel { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.answer { padding: 24px 26px; }
+.answer h2 { font-size: 22px; letter-spacing: -.02em; margin-bottom: 6px; }
+.section { margin-top: 20px; }
+.section h4 { font-size: 13px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin-bottom: 10px; }
+.steps li { margin: 0 0 8px 18px; }
+.insight { background: var(--accent-soft); border-radius: 12px; padding: 12px 14px; font-size: 14px; color: #154c41; display: flex; gap: 10px; }
+.tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tool { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.tool b { display: block; font-size: 14px; }
+.tool span { font-size: 13px; color: var(--muted); }
+.build { margin-top: 22px; border: 2px solid var(--accent); border-radius: 16px; padding: 20px; background: linear-gradient(180deg, #F3FAF7, #fff); }
+.build h3 { font-size: 18px; letter-spacing: -.01em; }
+.offers { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.offer { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.offer .price { font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+.offer.best { border-color: var(--accent); }
+.composer { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 8px 8px 20px; color: var(--faint); }
+.composer .send { margin-left: auto; width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; }
+.side .card { padding: 20px; margin-bottom: 16px; }
+.side h4 { font-size: 15px; margin-bottom: 8px; }
+.side input { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; font: inherit; margin: 10px 0; }
+.kv { display: flex; justify-content: space-between; font-size: 14px; padding: 7px 0; border-bottom: 1px dashed var(--line); }
+.kv:last-child { border: 0; }
+.actions { display: flex; gap: 8px; margin-top: 14px; }
+</style></head>
+<body>
+<nav class="nav">
+  <div class="logo"><div class="logo-mark"></div>Bridge</div>
+  <div style="display:flex;gap:10px"><a class="btn">＋ New question</a><a class="btn btn-dark">Talk to a person</a></div>
+</nav>
+
+<div class="wrap">
+  <div class="thread">
+    <div class="msg-user">We miss catering orders because they come in by email, text and phone and nobody tracks them. We probably lose a few a month.</div>
+
+    <div class="agent"><div class="avatar"></div><div class="bubble followup">
+      Quick question so I can be specific: roughly how many catering inquiries do you get in a typical month?
+      <div class="opts"><span class="chip">Under 10</span><span class="chip sel">10 to 30</span><span class="chip">30 to 100</span><span class="chip">100+</span></div>
+    </div></div>
+
+    <div class="agent"><div class="avatar"></div><div class="bubble card answer">
+      <span class="tag">Lead capture</span> <span class="tag tag-warm">Restaurant · 10 to 30 inquiries/mo</span>
+      <h2 style="margin-top:12px">Put every catering request in one place, and reply automatically</h2>
+      <p class="muted">Right now inquiries land in three channels and depend on someone noticing them. At 10 to 30 a month, missing even 3 could cost you $1,500 to $4,000 in orders.</p>
+
+      <div class="section"><div class="insight">💡 <span><b>Businesses like yours:</b> restaurants that asked us about this most often fixed it with a single inquiry form plus an instant auto-reply. Most saw replies go from hours to minutes.</span></div></div>
+
+      <div class="section"><h4>Try this yourself this week</h4>
+        <ol class="steps">
+          <li>Add one catering form to your website and Google profile, and point every channel to it.</li>
+          <li>Set an instant auto-reply with your menu, minimums and a link to book a call.</li>
+          <li>Track every request in one shared sheet with a status: new, quoted, booked, lost.</li>
+        </ol>
+      </div>
+
+      <div class="section"><h4>Tools that fit</h4>
+        <div class="tools">
+          <div class="tool"><b>Form + auto-reply</b><span>Free to $20/mo</span></div>
+          <div class="tool"><b>Text/call capture</b><span>$30 to $80/mo</span></div>
+          <div class="tool"><b>Simple pipeline</b><span>Free to $25/mo</span></div>
+        </div>
+      </div>
+
+      <div class="build">
+        <h3>Want us to set this up for you?</h3>
+        <p class="muted" style="font-size:14px">We connect email, text and phone into one inbox, add instant replies and follow-ups, and send you a weekly summary. Done-right guarantee.</p>
+        <div class="offers">
+          <div class="offer"><div class="muted" style="font-size:13px">One-time setup</div><div class="price">$1,200</div><div class="muted" style="font-size:13px">You own it, we hand it over</div><a class="btn" style="margin-top:10px">Get started</a></div>
+          <div class="offer best"><div style="font-size:13px;color:var(--accent);font-weight:600">Done for you · most popular</div><div class="price">$149<span style="font-size:14px;font-weight:500" class="muted">/mo</span></div><div class="muted" style="font-size:13px">Setup included, we run and maintain it</div><a class="btn btn-primary" style="margin-top:10px">Start monthly plan</a></div>
+        </div>
+      </div>
+      <div class="actions"><span class="chip">👍 Helpful</span><span class="chip">👎 Not quite</span><span class="chip">📧 Email me this</span><span class="chip">🔗 Share</span></div>
+    </div></div>
+
+    <div class="composer">Ask a follow-up, or describe another problem...<span class="send">↑</span></div>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h4>Save your answer</h4>
+      <p class="muted" style="font-size:14px">Get this plan by email, plus a short checklist. Free.</p>
+      <input placeholder="you@yourbusiness.com">
+      <label style="font-size:12.5px;color:var(--muted);display:flex;gap:8px"><input type="checkbox" style="width:auto;margin:2px 0 0" checked> Send me tips for businesses like mine</label>
+      <a class="btn btn-dark" style="width:100%;justify-content:center;margin-top:12px">Email my plan</a>
+    </div>
+    <div class="card">
+      <h4>What we understood</h4>
+      <div class="kv"><span class="muted">Business</span><span>Restaurant</span></div>
+      <div class="kv"><span class="muted">Problem</span><span>Missed catering leads</span></div>
+      <div class="kv"><span class="muted">Volume</span><span>10 to 30 / month</span></div>
+      <div class="kv"><span class="muted">Channels</span><span>Email, text, phone</span></div>
+      <div class="kv"><span class="muted">Location</span><span>Brooklyn, NY</span></div>
+      <p class="muted" style="font-size:12.5px;margin-top:10px">Edit anything that's wrong and the answer updates.</p>
+    </div>
+    <div class="card" style="background:var(--ink);color:#fff;border-color:var(--ink)">
+      <h4>Rather talk it through?</h4>
+      <p style="font-size:14px;color:#C9CDD3">15 minutes with a real person. No pressure.</p>
+      <a class="btn" style="margin-top:12px">Book a call</a>
+    </div>
+  </aside>
+</div>
+</body></html>
