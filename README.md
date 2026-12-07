@@ -22,6 +22,7 @@ Idea stage. Brainstormed December 2026. Nothing built yet.
 | [docs/05-mvp-plan.md](docs/05-mvp-plan.md) | Phased plan, first experiments, success and kill criteria |
 | [docs/06-market-scan.md](docs/06-market-scan.md) | What already exists and what the 2026 surveys say |
 | [docs/07-hard-questions.md](docs/07-hard-questions.md) | Challenges to the current direction we need to answer together |
+| [docs/08-alignment-and-data-bet.md](docs/08-alignment-and-data-bet.md) | Where we landed, differentiators, tiers, and how we test the data bet |
 | [docs/decisions.md](docs/decisions.md) | Decision log (proposed and agreed) |
 
 ## Next decisions (needs both of us)
