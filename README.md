@@ -27,6 +27,7 @@ Idea stage. Brainstormed December 2026. Nothing built yet.
 | [design/README.md](design/README.md) | First-pass mockups: landing, answer, plans, owner dashboard, problem index |
 | [docs/10-agent-architecture.md](docs/10-agent-architecture.md) | Proposed agent design, speed targets, and what the agent needs on day one |
 | [docs/11-admin-and-data-views.md](docs/11-admin-and-data-views.md) | Requirements for the internal admin dashboard and data view |
+| [knowledge/](knowledge/) | The agent's knowledge base: tools they already own (first draft), templates for playbooks, industries and tests |
 | [docs/research/](docs/research/) | Research: competitor follow-ups, data buyers and interview kit, owner interview guide |
 | [docs/decisions.md](docs/decisions.md) | Decision log (proposed and agreed) |
 

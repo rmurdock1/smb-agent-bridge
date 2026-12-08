@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>06 Admin dashboard</title><link rel="stylesheet" href="styles.css">
+<style>
+body { background: #F3F2EE; }
+.app { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+.sidebar { background: var(--ink); color: #C9CDD3; padding: 22px 14px; }
+.sidebar .logo { color: #fff; padding: 0 8px 4px; }
+.sidebar .sub { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #8A9099; padding: 0 8px 18px; }
+.nav-i { padding: 9px 12px; border-radius: 10px; font-size: 14px; display: flex; justify-content: space-between; margin-top: 2px; }
+.nav-i.on { background: #2A2E35; color: #fff; font-weight: 600; }
+.nav-i .n { background: var(--accent); color: #fff; font-size: 11px; padding: 1px 7px; border-radius: 999px; font-weight: 700; }
+.main { padding: 22px 28px; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.top h1 { font-size: 22px; letter-spacing: -.02em; }
+.search { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; width: 320px; color: var(--faint); font-size: 14px; }
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 18px 0; }
+.kpi { padding: 14px 16px; }
+.kpi .v { font-size: 24px; font-weight: 700; letter-spacing: -.02em; }
+.kpi .l { font-size: 12.5px; color: var(--muted); }
+.grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; }
+.panel { padding: 16px 18px; }
+.panel h3 { font-size: 15px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.lead { display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.lead b { font-size: 14px; }
+.lead .meta { font-size: 12.5px; color: var(--muted); }
+.lead .sum { grid-column: 1 / 3; font-size: 13.5px; color: #3A3F47; background: var(--bg); border-radius: 10px; padding: 8px 10px; }
+.lead .acts { grid-column: 1 / 3; display: flex; gap: 8px; }
+.btn-s { font-size: 12.5px; padding: 6px 12px; }
+.score { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+.hi { background: #DCEFE6; color: #1E6B5C; } .md { background: var(--warm); color: #8A5A1F; }
+.ai { display: inline-flex; gap: 6px; align-items: center; font-size: 11.5px; font-weight: 600; color: var(--accent); }
+.board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.col { background: var(--bg); border-radius: 10px; padding: 8px; min-height: 120px; }
+.col .h { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 6px; display: flex; justify-content: space-between; }
+.job { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 7px 8px; font-size: 12.5px; margin-bottom: 6px; }
+.job span { display: block; color: var(--muted); font-size: 11.5px; }
+.job.stuck { border-color: var(--warn); }
+.health .row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+.health .row .t { flex: 1; } .health .row .t span { display: block; color: var(--muted); font-size: 12px; }
+.proposal { margin-top: 16px; padding: 16px 18px; }
+.proposal .cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+.line { display: flex; justify-content: space-between; font-size: 13.5px; padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.drafted { font-size: 12px; color: var(--muted); background: var(--accent-soft); padding: 6px 10px; border-radius: 8px; margin-bottom: 10px; }
+</style></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo"><div class="logo-mark"></div>Bridge</div>
+    <div class="sub">Team console</div>
+    <div class="nav-i on">Today</div>
+    <div class="nav-i">Lead inbox <span class="n">12</span></div>
+    <div class="nav-i">Proposals <span class="n">3</span></div>
+    <div class="nav-i">Jobs</div>
+    <div class="nav-i">Clients</div>
+    <div class="nav-i">Agent health <span class="n" style="background:var(--warn)">1</span></div>
+    <div class="nav-i">Support <span class="n">4</span></div>
+    <div class="nav-i">Data view</div>
+    <div class="nav-i">Knowledge base</div>
+    <div class="nav-i">Billing</div>
+  </aside>
+  <main class="main">
+    <div class="top"><h1>Today</h1><div class="search">Search clients, leads, jobs...</div></div>
+
+    <div class="kpis">
+      <div class="card kpi"><div class="l">New leads (24h)</div><div class="v">12</div></div>
+      <div class="card kpi"><div class="l">Proposals awaiting review</div><div class="v">3</div></div>
+      <div class="card kpi"><div class="l">Jobs in progress</div><div class="v">7</div></div>
+      <div class="card kpi"><div class="l">Live client agents</div><div class="v">23</div></div>
+      <div class="card kpi"><div class="l">Monthly recurring</div><div class="v">$3,280</div></div>
+    </div>
+
+    <div class="grid">
+      <div class="card panel">
+        <h3>Lead inbox <span class="ai">✦ Ranked by AI: readiness × fit</span></h3>
+        <div class="lead">
+          <div><b>Dental office · 8 staff · Queens, NY</b><div class="meta">Missed calls at lunch and after 5pm · wants help now · consented to contact</div></div>
+          <span class="score hi">Fit 92</span>
+          <div class="sum">Uses Google Workspace and a booking tool with an AI receptionist they never turned on. Best match: <b>Set up what you own</b> + call forwarding. Patient data involved: use HIPAA-ready setup only.</div>
+          <div class="acts"><a class="btn btn-primary btn-s">Review drafted proposal</a><a class="btn btn-s">Open conversation</a><a class="btn btn-s">Book call</a></div>
+        </div>
+        <div class="lead">
+          <div><b>Landscaping · 14 staff · Long Island, NY</b><div class="meta">Customers pay invoices late · this quarter · consented</div></div>
+          <span class="score hi">Fit 85</span>
+          <div class="sum">On QuickBooks Online Plus. Payments Agent and automatic reminders not set up. Quick win, likely one-time setup.</div>
+          <div class="acts"><a class="btn btn-primary btn-s">Review drafted proposal</a><a class="btn btn-s">Open conversation</a></div>
+        </div>
+        <div class="lead">
+          <div><b>Bakery · 4 staff · Brooklyn, NY</b><div class="meta">Custom cake orders lost across Instagram DMs, texts and email · someday</div></div>
+          <span class="score md">Fit 64</span>
+          <div class="sum">Low urgency. Suggest nurture email with DIY steps; revisit in 30 days.</div>
+          <div class="acts"><a class="btn btn-s">Send nurture email</a><a class="btn btn-s">Open conversation</a></div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="card panel health">
+          <h3>Agent health</h3>
+          <div class="row"><i class="dot" style="background:var(--warn)"></i><div class="t">Cravin · after-hours phone agent<span>Menu changed; answers out of date. AI drafted the fix.</span></div><a class="btn btn-s">Approve fix</a></div>
+          <div class="row"><i class="dot" style="background:var(--ok)"></i><div class="t">Park Slope Salon · booking replies<span>All good · 41 conversations this week</span></div></div>
+          <div class="row"><i class="dot" style="background:var(--ok)"></i><div class="t">Ridge Plumbing · lead capture<span>All good · 18 leads captured</span></div></div>
+        </div>
+        <div class="card panel">
+          <h3>Support queue <span class="muted" style="font-size:12px;font-weight:500">AI replies drafted</span></h3>
+          <div class="lead" style="grid-template-columns:1fr"><div><b>"Can the bot mention our holiday hours?"</b><div class="meta">Park Slope Salon · 2h ago</div></div><div class="acts"><a class="btn btn-primary btn-s">Send drafted reply + update agent</a></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card panel" style="margin-top:16px">
+      <h3>Jobs</h3>
+      <div class="board">
+        <div class="col"><div class="h">Scoped <span>2</span></div><div class="job">Dental office<span>Set up what you own</span></div><div class="job">Landscaping<span>Invoice reminders</span></div></div>
+        <div class="col"><div class="h">Proposed <span>3</span></div><div class="job">Coffee shop<span>Lead capture</span></div><div class="job stuck">Auto repair<span>No reply in 6 days</span></div></div>
+        <div class="col"><div class="h">Building <span>2</span></div><div class="job">Yoga studio<span>Booking + missed calls · day 2 of 3</span></div><div class="job">Florist<span>Inbox triage</span></div></div>
+        <div class="col"><div class="h">Live · guarantee window <span>3</span></div><div class="job">Ridge Plumbing<span>Day 12 of 30</span></div></div>
+        <div class="col"><div class="h">Maintaining <span>11</span></div><div class="job">Cravin<span>Monthly report due Fri</span></div><div class="job">Park Slope Salon<span>Healthy</span></div></div>
+      </div>
+    </div>
+
+    <div class="card proposal">
+      <h3 style="font-size:15px;margin-bottom:8px;display:flex;justify-content:space-between">Proposal draft · Dental office, Queens <span class="ai">✦ Drafted from playbook "Missed calls: set up what you own"</span></h3>
+      <div class="drafted">Review before sending. AI flagged: patient information involved; use only HIPAA-ready tools and sign a business associate agreement.</div>
+      <div class="cols">
+        <div>
+          <div class="line"><span>Turn on and configure the booking tool's AI receptionist</span><span>Included</span></div>
+          <div class="line"><span>Forward missed and after-hours calls to it</span><span>Included</span></div>
+          <div class="line"><span>Weekly summary of calls and bookings by email</span><span>Included</span></div>
+          <div class="line"><span>Done-right guarantee, 30 days</span><span>Included</span></div>
+        </div>
+        <div>
+          <div class="line"><b>One-time setup</b><b>$650</b></div>
+          <div class="line"><span>Or monthly, we maintain it</span><span>$129/mo</span></div>
+          <div class="line"><span>Estimated build time</span><span>3 hours</span></div>
+          <div style="display:flex;gap:8px;margin-top:12px"><a class="btn btn-primary">Send to client</a><a class="btn">Edit</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

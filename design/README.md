@@ -37,6 +37,16 @@ The future paid data product: anonymized counts of problems by industry and loca
 
 ![Index](screenshots/05-insights.png)
 
+## 6. Admin dashboard (team console)
+What the team sees each day: leads ranked by AI for readiness and fit with a summary and suggested service, agent health with AI-drafted fixes to approve, a support queue with drafted replies, a job board (scoped to maintaining, with the 30-day guarantee window), and a proposal drafted from a playbook with privacy flags.
+
+![Admin dashboard](screenshots/06-admin-dashboard.png)
+
+## 7. Data view (internal)
+Conversations over time (with marketing spikes labeled), the funnel from question to paid, problems by industry as a heat map, which tools owners already have and how few use the built-in AI (the "set up what you own" signal), cost and speed per conversation, and a searchable problem library.
+
+![Data view](screenshots/07-data-view.png)
+
 ## Open design questions
 
 - Do we show prices in the first answer, or only after a follow-up?
