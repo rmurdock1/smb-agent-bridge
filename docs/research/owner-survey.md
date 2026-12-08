@@ -13,7 +13,7 @@ December 8, 2026. A short online survey to reach more owners than interviews alo
 | Typeform | Paid for useful volume | Polished one-question-at-a-time feel | Response caps on cheaper plans |
 | Jotform | Free tier with limits | Many templates | Busier interface |
 
-**Recommendation:** build in Tally, send results to Google Sheets, and later pipe them into the problem library. Add a hidden field `src` so every share link shows where the response came from.
+**Live:** see [survey-links.md](survey-links.md). **Recommendation:** build in Tally, send results to Google Sheets, and later pipe them into the problem library. Add a hidden field `src` so every share link shows where the response came from.
 
 ## The survey (about 5 minutes, 10 questions)
 
