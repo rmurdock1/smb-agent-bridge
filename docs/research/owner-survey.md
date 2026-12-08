@@ -89,10 +89,12 @@ Use paid panels only to fill gaps (an industry or region the free channels miss)
 > 5-minute survey for small business owners. Get 3 free quick wins for your business.
 > [QR code]
 
-## Targets (first 4 weeks)
-- 100 completed surveys across at least 10 industries
-- 20 owners agree to a 15-minute call
-- Quick wins sent within 48 hours to everyone who asked
+## Targets
+**This week (to inform the Friday direction, see docs/12-direction-week.md):** 15 to 25 responses from owners we know, plus 5 quick conversations.
+
+**Ongoing:** the survey stays open and keeps collecting. Once the prompt box is live, every conversation adds to the same picture, so the survey becomes a supplement rather than the main source.
+
+Quick wins sent within 48 hours to everyone who asked.
 
 ## After launch
 - Weekly: tally problem categories, tools used, willingness to pay; tag responses into the problem library

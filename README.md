@@ -28,6 +28,7 @@ Idea stage. Brainstormed December 2026. Nothing built yet.
 | [docs/10-agent-architecture.md](docs/10-agent-architecture.md) | Proposed agent design, speed targets, and what the agent needs on day one |
 | [docs/11-admin-and-data-views.md](docs/11-admin-and-data-views.md) | Requirements for the internal admin dashboard and data view |
 | [knowledge/](knowledge/) | The agent's knowledge base: tools they already own (first draft), templates for playbooks, industries and tests |
+| [docs/12-direction-week.md](docs/12-direction-week.md) | This week's plan: decisions to lock by Friday Dec 11 and first-version scope |
 | [docs/research/](docs/research/) | Research: competitor follow-ups, data buyers and interview kit, owner interview guide |
 | [docs/decisions.md](docs/decisions.md) | Decision log (proposed and agreed) |
 
