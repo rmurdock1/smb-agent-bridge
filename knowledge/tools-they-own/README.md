@@ -16,8 +16,14 @@ The core of the bridge idea: most owners already pay for tools with AI built in,
 | [clover.md](clover.md) | AI website and ecommerce | Online store synced to the register |
 | [meta-business-agent.md](meta-business-agent.md) | WhatsApp, Messenger, Instagram AI agent | 24/7 replies to DMs and orders |
 | [booking-platforms.md](booking-platforms.md) | Vagaro, Booksy, Mindbody and others | Built-in AI receptionists |
+| [jobber.md](jobber.md) | Jobber Receptionist and Copilot | Receptionist that books jobs ($29 add-on, included on Plus) |
+| [housecall-pro.md](housecall-pro.md) | Housecall Pro AI Team and CSR AI | Free AI Team most owners haven't opened |
+| [phone-systems.md](phone-systems.md) | Quo (Sona), RingCentral AI Receptionist | AI answering already on the business line |
+| [yelp-for-business.md](yelp-for-business.md) | Yelp Host, Receptionist, Smart Lead Reply | Only if Yelp drives real calls or leads |
+| [hubspot-free-crm.md](hubspot-free-crm.md) | HubSpot free CRM with Breeze | Free lead inbox and website chatbot |
+| [website-builders.md](website-builders.md) | Wix and Squarespace AI | Website chat that answers visitors 24/7 |
 
 ## Gaps to fill next
 - Confirm every `(verify)` item in a live or demo account (setup steps, plan gating, on-by-default)
-- Add: Yelp for Business, Wix and Squarespace, HubSpot (free CRM), Zoom and phone systems (RingCentral, Google Voice, Dialpad), Jobber and Housecall Pro (home services), dental and medical practice software
+- Add: Google Voice, Dialpad, Zoom Phone; ServiceTitan; dental and medical practice software; OpenTable and Resy; Mailchimp; Gusto and ADP payroll
 - Add plan-by-plan price tables for Toast, Shopify and Clover

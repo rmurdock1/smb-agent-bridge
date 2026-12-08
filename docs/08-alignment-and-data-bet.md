@@ -41,7 +41,7 @@ The chat is the front door. The difference is what happens after it.
 | Tier | What the owner gets | Price idea |
 |---|---|---|
 | Free | A limited number of answers before creating an account; then a monthly limit | $0 |
-| Agent-only | Self-serve automations and agents from our standard catalog, set up with light help | Low monthly |
+| Self-serve (Insights) | Our agent with business memory, personalized "what to fix next" recommendations, benchmarks and visualizations from anonymized data, plus ready-made automations with light help | Low monthly (for example $19 to $49) |
 | Human-assisted | We set it up, test it and maintain it | Setup fee plus monthly |
 | Full service | Assessment, strategy and execution, with ongoing reviews | Project price plus retainer |
 

@@ -73,9 +73,15 @@ This is cheaper, safer and easier to improve than fine-tuning, and it can be upg
 4. Patterns show which problems are common enough to turn into services.
 5. At scale, aggregated insights (how many businesses face which problems, by industry and city/state) attract partners, and that revenue keeps prices low for owners.
 
-## The core offer: a bridge to the tools you already have
+## How we help: three ways, one front door
 
-Most owners already pay for tools with AI built in (POS, Google, Microsoft, QuickBooks, booking apps) but never set it up, because that means calling support or digging through settings. We meet owners where they are: describe the problem, get guidance that starts with what you already own, and choose whether we set it up and connect it for you.
+We're the bridge between an owner's problem and the right fix, whatever that fix is. Connecting the tools they already own is one service among several, not the whole business.
+
+1. **Set up what you already own.** Many owners already pay for tools with AI built in (POS, Google, Microsoft, QuickBooks, booking and phone apps) and never turned it on. We set it up and connect it. Quick, low-cost, high-trust first win.
+2. **Custom builds.** When nothing they own fits, we build it: cross-tool lead capture, agents that span several systems, reporting that pulls from everywhere. One-time or maintained monthly.
+3. **A low-cost self-serve AI experience.** For owners who want to do it themselves: ongoing access to our agent, their business memory, personalized "what to fix next" recommendations, and benchmarks and visualizations from our anonymized data ("how businesses like yours handle this"). Priced well below done-for-you services.
+
+The agent always starts with what the owner already has, then recommends the right path: DIY, self-serve, set up, or custom.
 
 ## Example services (we will let the data decide)
 
